@@ -1,0 +1,190 @@
+html {
+  font-size: 14px;
+}
+
+@media (min-width: 768px) {
+  html {
+    font-size: 16px;
+  }
+}
+
+.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
+  box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
+}
+
+html {
+  position: relative;
+  min-height: 100%;
+}
+
+body {
+  margin-bottom: 60px;
+}
+
+.form-floating > .form-control-plaintext::placeholder, .form-floating > .form-control::placeholder {
+  color: var(--bs-secondary-color);
+  text-align: end;
+}
+
+.form-floating > .form-control-plaintext:focus::placeholder, .form-floating > .form-control:focus::placeholder {
+  text-align: start;
+}
+
+
+:root {
+    --sidebar-width: 260px;
+}
+
+body {
+    overflow-x: hidden;
+    background-color: #f8f9fa;
+}
+
+@media (min-width: 992px) {
+    .sidebar-wrapper {
+        width: var(--sidebar-width);
+        height: 100vh;
+        position: fixed;
+        top: 0;
+        right: 0;
+        background-color: #ffffff;
+        border-left: 1px solid #dee2e6;
+        z-index: 1040;
+        overflow-y: auto;
+        padding-top: 20px;
+    }
+
+    .main-wrapper {
+        margin-right: var(--sidebar-width);
+        width: calc(100% - var(--sidebar-width));
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        transition: all 0.3s ease;
+    }
+
+    .mobile-navbar {
+        display: none;
+    }
+}
+
+@media (max-width: 991.98px) {
+    .sidebar-wrapper {
+        display: none !important;
+    }
+
+    .main-wrapper {
+        margin-right: 0 !important;
+        width: 100% !important;
+    }
+
+    .mobile-navbar {
+        display: block !important;
+        background-color: #ffffff;
+        border-bottom: 1px solid #dee2e6;
+        padding: 10px 15px;
+    }
+}
+
+.content-container {
+    padding: 25px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.dropdown-menu {
+    z-index: 1050 !important;
+}
+
+.admin-header {
+    background-color: #ffffff;
+    border-bottom: 1px solid #e9ecef;
+    position: sticky;
+    top: 0;
+    z-index: 999;
+}
+
+.nav-link-custom {
+    color: #495057;
+    padding: 12px 20px;
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    font-weight: 500;
+    transition: all 0.2s ease;
+    border-right: 4px solid transparent;
+}
+
+    .nav-link-custom:hover {
+        background-color: #f8f9fa;
+        color: #0d6efd;
+    }
+
+    .nav-link-custom i {
+        margin-left: 12px;
+        font-size: 1.1rem;
+    }
+
+    .nav-link-custom.active {
+        background-color: #e7f1ff;
+        color: #0d6efd;
+        border-right: 4px solid #0d6efd;
+    }
+
+.brand-section .brand-logo {
+    background-color: #f0f4ff;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.search-box .form-control {
+    border-radius: 20px;
+    font-size: 0.85rem;
+    padding-right: 10px;
+}
+
+.search-box .input-group-text {
+    border-radius: 20px 0 0 20px;
+}
+
+[dir="rtl"] .search-box .form-control {
+    border-radius: 20px 0 0 20px;
+}
+
+[dir="rtl"] .search-box .input-group-text {
+    border-radius: 0 20px 20px 0;
+}
+
+.admin-tools .btn-sm {
+    font-size: 0.85rem;
+}
+
+.cursor-pointer {
+    cursor: pointer;
+}
+
+.dropdown-item:hover {
+    background-color: #f8f9fa;
+}
+.form-control:focus, .form-select:focus {
+    border-color: #0d6efd;
+    box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.1);
+}
+
+.input-group-text {
+    color: #6c757d;
+}
+
+/* انیمیشن ملایم برای کارت‌ها */
+.card {
+    transition: transform 0.2s ease;
+}
+
+/* تنظیمات اختصاصی برای نمایش بهتر در موبایل */
+@media (max-width: 768px) {
+    .d-grid.gap-2.d-md-flex {
+        display: grid !important; /* در موبایل دکمه‌ها زیر هم باشند */
+    }
+}
